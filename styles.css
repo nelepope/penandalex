@@ -886,7 +886,7 @@ figure.map img {
 .side-photo {
   display: block;
   background: var(--white);
-  padding: 4px;
+  padding: 7px;
   object-fit: cover;
 }
 
