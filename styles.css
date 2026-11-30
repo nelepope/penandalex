@@ -881,3 +881,53 @@ figure.map img {
   line-height: 1.1;
   color: var(--coral);
 }
+
+/* ---------- Side photos (details page) ---------- */
+.side-photo {
+  display: block;
+  background: var(--white);
+  padding: 6px;
+  box-shadow: 0 2px 10px rgba(32, 96, 42, 0.12);
+}
+
+/* small screens: the two photos sit side by side above the schedule */
+.side-photos {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 2rem;
+}
+
+.side-photos .side-photo {
+  width: min(40%, 170px);
+  height: auto;
+}
+
+/* wide screens: one photo overlaps the right edge of the schedule,
+   the other sits just outside the column, a little higher */
+@media (min-width: 1150px) {
+  section.has-photos {
+    position: relative;
+  }
+
+  .side-photos {
+    display: block;
+    margin: 0;
+  }
+
+  .side-photos .side-photo {
+    position: absolute;
+    width: 178px;
+    z-index: 1;
+  }
+
+  .side-photo-a {
+    right: -4px;
+    top: 95px;
+  }
+
+  .side-photo-b {
+    left: calc(100% + 30px);
+    top: -10px;
+  }
+}
