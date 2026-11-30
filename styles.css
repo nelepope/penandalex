@@ -886,8 +886,8 @@ figure.map img {
 .side-photo {
   display: block;
   background: var(--white);
-  padding: 6px;
-  box-shadow: 0 2px 10px rgba(32, 96, 42, 0.12);
+  padding: 4px;
+  object-fit: cover;
 }
 
 /* small screens: the two photos sit side by side above the schedule */
@@ -899,13 +899,14 @@ figure.map img {
 }
 
 .side-photos .side-photo {
-  width: min(40%, 170px);
+  width: min(40%, 150px);
   height: auto;
 }
 
-/* wide screens: one photo overlaps the right edge of the schedule,
-   the other sits just outside the column, a little higher */
-@media (min-width: 1150px) {
+/* wide screens: the yellow photo starts level with the Ceremony heading and
+   runs just past the right edge of the schedule; the blue one sits beside
+   it, outside the column and a little lower */
+@media (min-width: 1020px) {
   section.has-photos {
     position: relative;
   }
@@ -917,17 +918,19 @@ figure.map img {
 
   .side-photos .side-photo {
     position: absolute;
-    width: 178px;
+    height: 145px;
     z-index: 1;
   }
 
-  .side-photo-a {
-    right: -4px;
-    top: 95px;
+  .side-photos .side-photo-a {
+    width: 132px;
+    left: 560px;
+    top: 0;
   }
 
-  .side-photo-b {
-    left: calc(100% + 30px);
-    top: -10px;
+  .side-photos .side-photo-b {
+    width: 122px;
+    left: 697px;
+    top: 43px;
   }
 }
