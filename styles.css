@@ -930,14 +930,12 @@ figure.map img {
     z-index: 2;
   }
 
-  /* blue jumper: no border, tipped right, tucked under the yellow one */
+  /* blue jumper: tipped right, tucked under the yellow one */
   .side-photos .side-photo-b {
     width: 122px;
     height: 146px;
     left: 717px;
     top: 67px;
-    padding: 0;
-    background: none;
     transform: rotate(7deg);
     z-index: 1;
   }
