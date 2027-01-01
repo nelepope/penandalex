@@ -429,12 +429,7 @@ footer {
   }
 }
 
-/* on the stacked cards, skip the Website line where there isn't one */
 @media (max-width: 640px) {
-  table.stays.taxis td:empty {
-    display: none;
-  }
-
   table.stays.taxis td:not(:first-child) {
     text-align: right;
   }
