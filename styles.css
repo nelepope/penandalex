@@ -884,7 +884,7 @@ div.rsvp-field > label,
 
 /* ---------- Map ---------- */
 figure.map {
-  margin: 0 0 1.5rem;
+  margin: 1.5rem 0;
 }
 
 figure.map img {
