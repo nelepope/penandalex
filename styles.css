@@ -417,21 +417,73 @@ footer {
   }
 }
 
-/* Taxi table: text columns, so left-aligned rather than centred */
-@media (min-width: 641px) {
-  table.stays.taxis {
-    margin-top: 1.2rem;
-  }
+/* ---------- Taxis ---------- */
+/* name and number joined by a dotted leader, like a printed menu */
+ul.taxis {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  max-width: 32rem;
+  font-weight: 300;
+  line-height: 1.5;
+}
 
-  table.stays.taxis th,
-  table.stays.taxis td {
-    text-align: left;
-  }
+ul.taxis li {
+  display: flex;
+  align-items: baseline;
+  padding: 0.45rem 0;
+}
+
+ul.taxis li::before {
+  content: '';
+  order: 1;
+  flex: 1 1 1rem;
+  min-width: 1rem;
+  margin: 0 0.6rem;
+  border-bottom: 2px dotted rgba(32, 96, 42, 0.3);
+}
+
+ul.taxis .taxi-phone {
+  order: 2;
+  text-align: right;
+  white-space: nowrap;
+}
+
+ul.taxis a {
+  color: var(--green);
+  text-decoration: none;
+  transition: color 0.15s ease;
+}
+
+ul.taxis .taxi-name a {
+  border-bottom: 1px solid rgba(255, 111, 115, 0.6);
+}
+
+ul.taxis .taxi-phone a {
+  color: var(--coral);
+  font-weight: 400;
+}
+
+ul.taxis a:hover {
+  color: var(--coral);
+}
+
+ul.taxis .taxi-phone a:hover {
+  color: var(--green);
+}
+
+/* hang the "or" to the left so the numbers and dots still line up */
+ul.taxis .taxi-or {
+  margin-left: -2em;
 }
 
 @media (max-width: 640px) {
-  table.stays.taxis td:not(:first-child) {
-    text-align: right;
+  ul.taxis {
+    font-size: 0.94rem;
+  }
+
+  ul.taxis li::before {
+    margin: 0 0.4rem;
   }
 }
 
